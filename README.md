@@ -1,6 +1,6 @@
 # Studiemateriaal Software Engineering BA3 Informatica
 
-Ter (tijdelijke) vervanging van het Blackboard platyform vind je hieronder het belangrijkste studiemateriaal voor het vak *Software Engineering* (BA3 Informatica)
+Ter (tijdelijke) vervanging van het Blackboard platform vind je hieronder het belangrijkste studiemateriaal voor het vak *Software Engineering* (BA3 Informatica)
 
 ## Slide Deck
 
